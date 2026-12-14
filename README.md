@@ -19,6 +19,12 @@ Prototipo responsive de reservas para un negocio ficticio con agenda. Incluye se
 
 > Demo educativa con datos ficticios. No está conectada a WhatsApp ni a un calendario real.
 
+### [Calculadora de citas perdidas](https://github.com/AlbertoLopezMonzon/calculadora-citas-perdidas)
+
+Herramienta gratuita para estimar, con cifras propias, el ingreso en riesgo cuando un negocio con cita no atiende consultas. Sin backend, sin registro y sin guardar datos.
+
+[Usar la calculadora](https://albertolopezmonzon.github.io/calculadora-citas-perdidas/)
+
 ## En qué estoy trabajando
 
 - Mejorar mis fundamentos de frontend.
