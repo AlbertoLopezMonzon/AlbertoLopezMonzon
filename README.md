@@ -9,11 +9,13 @@ Desarrollador web en formación, desde **Valencia**.
 
 ## Proyecto destacado
 
-### Reservas WhatsApp — Estudio Alba
+### [Reservas WhatsApp — Estudio Alba](https://github.com/AlbertoLopezMonzon/reservas-whatsapp)
 
 Prototipo responsive de reservas para un negocio ficticio con agenda. Incluye selector de sector, formulario de cita, chat simulado de WhatsApp y panel local de reservas.
 
 **Tecnologías:** HTML · CSS · JavaScript
+
+[Ver demo en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/)
 
 > Demo educativa con datos ficticios. No está conectada a WhatsApp ni a un calendario real.
 
