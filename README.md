@@ -25,6 +25,12 @@ Herramienta gratuita para estimar, con cifras propias, el ingreso en riesgo cuan
 
 [Usar la calculadora](https://albertolopezmonzon.github.io/calculadora-citas-perdidas/)
 
+### [Generador de mensajes de WhatsApp](https://github.com/AlbertoLopezMonzon/generador-mensajes-whatsapp)
+
+Herramienta gratuita para crear mensajes de bienvenida, fuera de horario, confirmación, recordatorio y cancelación para negocios con cita. Sin registro y sin guardar datos.
+
+[Usar el generador](https://albertolopezmonzon.github.io/generador-mensajes-whatsapp/)
+
 ## En qué estoy trabajando
 
 - Mejorar mis fundamentos de frontend.
