@@ -15,7 +15,7 @@ Prototipo responsive de reservas para un negocio ficticio con agenda. Incluye se
 
 **Tecnologías:** HTML · CSS · JavaScript
 
-[Ver demo en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/)
+[Ver demo en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/) · [Kit de plantillas](https://albertolopezmonzon.github.io/reservas-whatsapp/kit.html) · [Mini-guía gratuita](https://albertolopezmonzon.github.io/reservas-whatsapp/guia.html)
 
 > Demo educativa con datos ficticios. No está conectada a WhatsApp ni a un calendario real.
 
